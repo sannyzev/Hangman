@@ -1,0 +1,23 @@
+# Hangman - .gitignore
+
+# Compiled code (game/Hangman.exe already contains it)
+bin/
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Logs and temporary files
+*.log
+*.tmp
+~$*.docx
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
